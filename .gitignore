@@ -1,0 +1,30 @@
+# Entorno Virtual
+# Nunca se debe subir, ya que contiene cientos de archivos específicos de tu máquina.
+# Se reconstruye usando requirements.txt.
+venv/
+
+# Archivos de caché y compilados de Python
+# Python los genera automáticamente para mejorar el rendimiento.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de entorno
+# ¡MUY IMPORTANTE! Este archivo contiene secretos como contraseñas de la base de datos.
+# Nunca debe ser público.
+.env
+
+# Carpeta de subidas
+# No queremos versionar los archivos que los usuarios suban (ej. los CVs).
+uploads/
+
+# Archivos de registro (logs)
+# Los logs son específicos de cada ejecución y no deben estar en el repositorio.
+*.log
+
+# Configuraciones de IDEs y editores de código
+# Evita conflictos entre las configuraciones personales de los desarrolladores.
+.vscode/
+.idea/
+.DS_Store
